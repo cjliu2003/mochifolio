@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+# Large / generated data stays out of git
+models/
+clips/*
+!clips/.gitkeep
+outputs/*
+!outputs/.gitkeep
